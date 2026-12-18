@@ -14,7 +14,7 @@
 [![Gradio](https://img.shields.io/badge/Gradio-Web%20UI-F97316?style=for-the-badge)](https://www.gradio.app/)
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 
-*DEPI Project – Team 2*
+
 
 [Overview](#-project-overview) •
 [Architecture](#-system-architecture) •
