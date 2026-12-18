@@ -551,7 +551,7 @@ Please follow PEP 8, include docstrings and type hints, and avoid committing lar
 
 ## 👤 Author & Acknowledgements
 
-**Md Sulaiman Qamar** *(DEPI Project – Team 2)*
+**Md Sulaiman Qamar** 
 
 - 📧 Email: [sulaiman.qamar511@gmail.com](mailto:sulaiman.qamar511@gmail.com)
 - 🐙 GitHub: [@DevcodeSulaiman](https://github.com/DevcodeSulaiman)
